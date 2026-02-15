@@ -1,2 +1,3 @@
 Hello from file2
 Update from file2
+Changes in feature-2 branch 
